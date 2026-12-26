@@ -186,6 +186,21 @@ The app produces no document exports. Its outputs are the alerts themselves (wit
 - **Research layer**: experiments are defined in a registry before results are read, results are recomputed from trade records on every page load, and incomplete days are held back. Broker news and Yahoo Finance headlines are shown for context only and never feed a trade decision.
 - **API**: a JSON API behind the pages.
 
+## Broker: Alpaca
+
+The broker behind Room Alerts is [Alpaca](https://alpaca.markets). Alpaca is a brokerage built around an API: there is no trading screen that I have to click through, and every quote, order and account figure is a request that my own code sends. That is what makes this project possible. Room Alerts uses Alpaca for two things:
+
+- **Market data**: the candles, the option chains and the option bid and ask prices come from Alpaca's market-data API. Each stored record keeps the data plan that produced it.
+- **Orders**: a buy is sent to my Alpaca account as a limit order. It fills at my limit or better, and it waits until it fills, I cancel it, or the market closes. Sell limits rest at Alpaca, so they keep working even when the app's own automatic selling is switched off.
+
+I put a few rules around that connection, because a mistake here costs real money:
+
+- **The page never talks to Alpaca.** The browser sends a request to the app's own server. The server passes it to the trading services, and those services hold the broker connection and do every check. Nothing in the page can reach the broker directly.
+- **A buy takes two steps.** I choose the contract, the quantity and the limit price. Then a review screen shows the exact contract, the limit, the most I can pay and the sell rules. The order goes out only when I confirm it there.
+- **A retry cannot trade twice.** If the answer to a sell request is lost, the page asks again with the same key, so the same contract is not sold a second time.
+- **Stale information is labelled.** If an alert was confirmed or withdrawn while the buy window was open, the window says so. If the account balance is not fresh, the page marks it as possibly out of date.
+- **Practice never reaches the broker.** The simulation and the show reel answer their own requests inside the page with made-up money. The server also refuses every order that comes from those pages.
+
 ## Tech stack
 
 three.js (WebGL 2) for the front end; Python, FastAPI and uvicorn; TradingView Lightweight Charts with custom layers (moving averages, ATR zones, Bollinger bands, long-term and aggressive trendlines, alert markers, volume); HTML and vanilla JavaScript; broker market-data, options and paper-trading APIs; broker news and Yahoo Finance feeds; Docker Compose; Grafana; Tailscale.
