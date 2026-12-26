@@ -21,32 +21,27 @@ I am the only user.
 
 This repository holds the documentation and pictures. The source code is not included.
 
-## Demo: one trading day in three minutes
+## Demo: a trading day in one minute
 
-[![Show reel: the Positions page with one contract turned gold at +200%. Select the picture to open the video.](screenshots/00j-show-reel-poster.png)](media/room-alerts-show-reel.mp4)
+[![Show reel: the Positions page with one contract turned gold at +200%. Select the picture to open the video.](screenshots/00j-show-reel-poster.png)](media/room-alerts-show-reel-highlights.mp4)
 
-*Select the picture to open the video (3 min 21 s, 1080p, with sound). If the page does not play it, use the download button there.*
+*Select the picture to open the video (1 min 4 s, 1080p, with sound).*
 
-The show reel is a page of the app itself. It plays one made-up trading day at high speed and goes through every page, so it shows what a normal day with Room Alerts feels like: wait for the candle to close, hear an alert, buy it in two steps, then watch the contracts and let the sell rules do their work. Every sound is the app's own sound, so turn the volume up.
+The show reel is a page of the app itself. It plays one made-up trading day at high speed and goes through every page. This video is the highlights of that reel. It shows what a normal day with Room Alerts feels like: hear an alert, buy it in two steps, then watch the contracts and let the sell rules do their work. Every sound is the app's own sound, so turn the volume up.
 
-Nothing in the video is real. The day, the four alerts, the prices and the $3,000 account are made up for the show, and the line "a made-up day, nothing is real" stays on the screen from start to finish. No order leaves the page.
+Nothing in the video is real. The day, the alerts, the prices and the $3,000 account are made up for the show, and the line "a made-up day, nothing is real" stays on the screen from start to finish. No order leaves the page.
 
 | Time | What happens |
 |---|---|
-| 0:06 | 9:30, the market opens: three beeps and the bell. Ten minutes before each hourly candle closes, a tick-tock tells me to look at what is forming. |
-| 0:23 | The first alert arrives. I open it, pick a contract by price, review the order and buy it. |
-| 0:32 | Two more alerts, then a fourth one that gets a stop loss. Four contracts are open. |
-| 0:59 | Positions: each contract is a tower. It is teal above the price I paid and orange below it. |
-| 1:02 | The first sale with a profit: one contract doubles and its sell limit fills. |
-| 1:14 | A contract passes +100% and glows. With "unlimited growth" on, it has no profit target, only a floor that follows the price up. |
-| 1:20 | The stop loss sells the losing contract at -50%. |
-| 1:31 | +200%: the whole contract turns gold. |
-| 1:40 | Hold E on Positions: the stock's hourly, daily and weekly charts appear beside the contract. |
-| 1:54 | +300%, the jackpot. |
-| 2:07 | Back on the Trade page: hold R for the sector's hourly chart, hold Q for the week's balance of calls against puts. |
-| 2:47 | History: every trade of the day, with the success rate and the profit per day. |
-| 2:53 | Replay: any past day again, candle by candle. |
-| 3:03 | 4:00, the closing bell, and the total for the day. |
+| 0:00 | The home screen, then the camera flies into the Trade page: hourly, daily and weekly charts above the day's alerts. |
+| 0:07 | An alert arrives. I open it, pick a contract by price, review the order and buy it. |
+| 0:17 | Positions: each contract is a tower, teal above the price I paid and orange below it. The first sale with a profit fills. |
+| 0:25 | +200%: the whole contract turns gold. A floor now follows the price up. |
+| 0:32 | Hold E on Positions: the stock's hourly, daily and weekly charts appear beside the contract. |
+| 0:38 | +300%, the jackpot. |
+| 0:46 | History: every trade of the day, with the success rate and the profit per day. |
+| 0:51 | Replay: any past day again, candle by candle. |
+| 0:56 | The total for the day. |
 
 The video was recorded frame by frame from the running page, so the motion is exact. Two labels that name outside sources were replaced with neutral words for the recording.
 
