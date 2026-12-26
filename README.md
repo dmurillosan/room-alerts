@@ -23,9 +23,9 @@ This repository holds the documentation and pictures. The source code is not inc
 
 ## Demo: a trading day in one minute
 
-[![Show reel: the Positions page with one contract turned gold at +200%. Select the picture to open the video.](screenshots/00j-show-reel-poster.png)](https://github.com/dmurillosan/room-alerts/raw/main/media/room-alerts-show-reel-highlights.mp4)
+https://github.com/user-attachments/assets/3a013de8-11c9-4097-bfc0-1a5c15e2b8d7
 
-*Select the picture to download the video (1 min 4 s, 1080p, 23 MB, with sound). GitHub does not play a file of this size in the browser.*
+*1 min 4 s, with sound. A sharper 1080p copy is in the repository: [download it](https://github.com/dmurillosan/room-alerts/raw/main/media/room-alerts-show-reel-highlights.mp4) (23 MB).*
 
 The show reel is a page of the app itself. It plays one made-up trading day at high speed and goes through every page. This video is the highlights of that reel. It shows what a normal day with Room Alerts feels like: hear an alert, buy it in two steps, then watch the contracts and let the sell rules do their work. Every sound is the app's own sound, so turn the volume up.
 
